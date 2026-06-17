@@ -1,0 +1,14 @@
+package com.pdfsign.backend.model;
+
+public enum AuditAction {
+    REGISTER,
+    LOGIN,
+    DOCUMENT_UPLOAD,
+    DOCUMENT_VIEW,
+    SIGNATURE_PLACEHOLDER_CREATED,
+    SIGNATURE_LINK_SHARED,
+    SIGNATURE_FINALIZED,
+    PUBLIC_SIGNATURE_COMPLETED,
+    SIGNATURE_REJECTED
+}
+
