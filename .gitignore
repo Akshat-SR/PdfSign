@@ -5,7 +5,7 @@ target/
 .env
 backend/.env
 backend/backend/storage/
-backend/bin
+backend/bin/
 
 
 *.iml
